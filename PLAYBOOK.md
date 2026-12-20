@@ -28,17 +28,17 @@ A walk-through of the same map with screenshots: [How I build with GoHighLevel](
 
 ## The seven AI employees
 
-The 12 blocks come together as seven AI employees. Each one does one job for the client's business, runs on the foundation and blocks listed beside it, and is switched on in this order, so the client gets value from the first week while the rest is built.
+The 12 blocks come together as seven AI employees. Each one has a single job that no other employee does, runs on the blocks listed beside it, and is switched on in this order, so the client gets value from the first week while the rest is built.
 
-1. **Lead Response and Booking Employee** (the AI receptionist, and the first one every client gets): answers every new enquiry within minutes by SMS, web chat or email, asks the qualifying questions, and books qualified leads straight into the calendar. Blocks 3, 6, 8 and 10.
-2. **Missed-Call Text-Back Employee:** texts back every missed call within a minute with the booking link, so a call taken while the team is on a job still turns into a booking. Block 12. Needs a phone number on the sub-account.
-3. **Follow-up Employee:** follows up leads who haven't booked, on day 1, day 3 and day 7, then closes them as lost so nobody is chased forever. Blocks 4 and 7.
-4. **Reminder and No-Show Employee:** confirms every booking, sends reminders 24 hours and 1 hour before, and offers a new time to anyone who doesn't show. Blocks 7 and 8.
-5. **AI Caller:** answers and makes calls with a natural voice, books to the calendar and hands over to a person when needed. Block 11. Stays off until the consultant says go.
-6. **Quote Follow-up Employee:** follows up after the call or site visit until the client says yes or no, and moves the card through the pipeline. Blocks 6, 7 and 9.
-7. **Review Employee:** asks every happy customer for a Google review once the job is done, to build the client's reputation. Block 5.
+1. **AI Receptionist** (the first one every client gets): answers every new enquiry within minutes, by SMS, web chat or email, and texts back every missed call with the booking link. It asks the qualifying questions and books qualified leads into the calendar. Blocks 3, 6, 8, 10 and 12.
+2. **Follow-up Employee:** keeps every open lead moving until there is a decision. That covers leads who haven't booked yet and leads waiting on a quote, then it closes them as won or lost so nobody is chased forever. Blocks 4, 6, 7 and 9.
+3. **Appointment Employee:** looks after every booked appointment: the confirmation, reminders 24 hours and 1 hour before, and a new time for anyone who doesn't show. Blocks 7 and 8.
+4. **Review Employee:** gets Google reviews by reaching out to the client's previous customers, starting with their existing customer list, and to every new customer once the job is done. Block 5.
+5. **AI Caller:** the voice of the business. It answers and makes phone calls, books into the calendar and hands over to a person when needed. Block 11. Stays off until the consultant says go.
+6. **Reactivation Employee:** goes back to old enquiries that never booked, months later, with a reason to talk again. Block 4 (email outreach) with its own workflow.
+7. **Reporting Employee:** sends the business owner a short weekly summary: new enquiries, bookings, no-shows, jobs won and new reviews, from the pipeline and calendar data.
 
-The client acquisition blocks (1 to 4) bring the leads in; these seven make sure every lead is answered, followed up, booked, reminded and reviewed.
+Each job belongs to one employee only: the Receptionist handles first contact, the Follow-up Employee handles open leads, the Appointment Employee handles booked ones, and the Review and Reactivation Employees handle past customers and old enquiries.
 
 ## Step 0: intake (one short message, then work)
 
