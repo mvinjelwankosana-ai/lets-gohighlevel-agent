@@ -26,6 +26,28 @@ The foundation comes first, because every block depends on it: custom fields, ta
 
 A walk-through of the same map with screenshots: [How I build with GoHighLevel](https://mvinjelwankosana-ai.github.io/mvinjelwankosana-ai/lets-gohighlevel/).
 
+## The seven AI employees
+
+The 12 blocks come together as seven AI employees. Each one has a single job that no other employee does, runs on the blocks listed beside it, and is switched on in this order.
+
+The client's website is not one of the seven. It is part of the setup foundation: the site builder, forms, chat widget and hosting, with local-business schema markup and a mobile speed check (Google PageSpeed Insights) before launch.
+
+1. **AI Receptionist:** answers every new enquiry on every channel (WhatsApp, SMS, web chat, Facebook, Instagram, email and phone calls), texts back every missed call by SMS or WhatsApp, asks the qualifying questions and books qualified leads into the calendar. Blocks 3, 8, 10, 11 and 12. Needs a local phone number and call forwarding on no-answer from the client's existing line, tested before go-live.
+2. **Appointment Setter:** looks after every booked appointment: the confirmation, reminders 24 hours and 1 hour before, and a new time for anyone who doesn't show. Blocks 7 and 8.
+3. **Follow-up:** keeps every open lead moving until there is a decision, including leads waiting on a quote, then closes them as won or lost so nobody is chased forever. Blocks 6, 7 and 9.
+4. **Outreach Specialist:** brings back old enquiries and past customers with WhatsApp, SMS and email campaigns, and lets the AI handle the replies. Block 4. Runs only on contacts with clear consent, inside the quiet hours below.
+5. **Reputation Manager:** asks past customers and every new customer, once the job is done, for a Google review, and replies to reviews. Block 5. Needs the client's Google Business Profile, with the consultant added as a manager.
+6. **Marketing Director:** runs the Facebook and Instagram ads and lead forms that feed the funnel, and sends the business owner a weekly report on enquiries, bookings, jobs won and reviews. Blocks 1 and 2. Needs the client's Meta Business Manager and an ad budget from the client.
+7. **AI Closer Coach:** records and transcribes sales calls, grades each one against the client's sales script, and gives staff a practice line with an AI voice agent that plays a difficult customer. Not built in: grading and role-play use add-on tools, and call recording waits for a legal check.
+
+## South African notes
+
+- **Consent (POPIA):** outreach and review messages go only to people who agreed to hear from the business. Get a POPIA review before the first campaign.
+- **Quiet hours (WASPA code):** no marketing messages on Sundays and public holidays, on Saturdays before 09:00 or after 13:00, or on other days between 20:00 and 08:00, unless the person agreed otherwise. Build these into every outreach and review workflow as wait steps.
+- **Phone numbers:** a South African number needs company registration documents, proof of a South African business address and the representative's ID. Two-way SMS works, but a business name as the sender doesn't. Test the number first, during the trial.
+- **Payments:** GoHighLevel's built-in payments don't handle rand or South African gateways such as PayFast. Connect a South African gateway through a third-party connector, or invoice outside GoHighLevel.
+- **Voice languages:** voice agents speak many languages, but an Afrikaans or isiZulu line needs its own agent. Test South African accents on real calls before go-live.
+
 ## Step 0: intake (one short message, then work)
 
 Before building, collect only what is missing, in one message with options where possible (a [Lusana Ask](https://github.com/mvinjelwankosana-ai/lusana-ask) sheet works well):
